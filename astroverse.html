@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Fraunces:opsz,wght,SOFT@9..144,600,0..100&family=Geist+Mono:wght@400;500&family=Geist:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="assets/css/case.css?v=10">
+  <link rel="stylesheet" href="assets/css/case.css?v=11">
 </head>
 <body>
   <a class="skip" href="#tldr">Skip to content</a>
@@ -71,10 +71,10 @@
         <ol>
           <li><a href="#tldr">30-second version</a></li>
           <li><a href="#context">Where we started</a></li>
-          <li><a href="#s1"><span>01</span>Verification wall</a></li>
-          <li><a href="#s2"><span>02</span>Endless swiping</a></li>
-          <li><a href="#s3"><span>03</span>Unreadable Kundli</a></li>
-          <li><a href="#s4"><span>04</span>Empty days</a></li>
+          <li><a href="#s1"><span>01</span>Is this person real?</a></li>
+          <li><a href="#s2"><span>02</span>Is anyone right for me?</a></li>
+          <li><a href="#s3"><span>03</span>What does this score mean?</a></li>
+          <li><a href="#s4"><span>04</span>Why come back tomorrow?</a></li>
           <li><a href="#results">Results</a></li>
           <li><a href="#learnings">What I learned</a></li>
         </ol>
@@ -83,13 +83,13 @@
       <article class="story">
         <details class="toc-m">
           <summary><span>On this page</span><b>30-second version</b></summary>
-          <nav aria-label="On this page, mobile"><ol><li><a href="#tldr">30-second version</a></li><li><a href="#context">Where we started</a></li><li><a href="#s1"><span>01</span>Verification wall</a></li><li><a href="#s2"><span>02</span>Endless swiping</a></li><li><a href="#s3"><span>03</span>Unreadable Kundli</a></li><li><a href="#s4"><span>04</span>Empty days</a></li><li><a href="#results">Results</a></li><li><a href="#learnings">What I learned</a></li></ol></nav>
+          <nav aria-label="On this page, mobile"><ol><li><a href="#tldr">30-second version</a></li><li><a href="#context">Where we started</a></li><li><a href="#s1"><span>01</span>Is this person real?</a></li><li><a href="#s2"><span>02</span>Is anyone right for me?</a></li><li><a href="#s3"><span>03</span>What does this score mean?</a></li><li><a href="#s4"><span>04</span>Why come back tomorrow?</a></li><li><a href="#results">Results</a></li><li><a href="#learnings">What I learned</a></li></ol></nav>
         </details>
         <!-- TL;DR -->
         <section id="tldr" class="block">
           <p class="kicker">Got 30 seconds?</p>
           <div class="tldr">
-            <div><h2 class="mini">The problem</h2><p>Astroverse 1.0 was a swipe app with an astrology score bolted on. People dropped off before they saw a profile, swiped without matching, and couldn't make sense of their Kundli score.</p></div>
+            <div><h2 class="mini">The problem</h2><p>Astroverse 1.0 asked people to trust strangers, a score and an app before giving them a reason to. They dropped off before they saw a profile, swiped without matching, and couldn't make sense of their Kundli score.</p></div>
             <div><h2 class="mini">What I did</h2><p>I rebuilt it around one idea: help someone decide about <b>one person</b>, not scroll past fifty. Verification moved to the moment of contact. Discover became 3 handpicked profiles a day. The Kundli got plain words. And Veda, an AI astrologer, gave people something to do after the day's picks.</p></div>
           </div>
           <dl class="metrics">
@@ -106,7 +106,7 @@
           <h2>A swipe app wearing a <em>Kundli</em></h2>
           <p>Astroverse is a dating app for Indian millennials and Gen Z who are dating with marriage in mind. It matches people on Guna Milan, a 36-point score worked out from both birth charts, the same compatibility check many families already trust.</p>
           <p>Version 1.0 followed the Western swipe playbook: an endless feed, a heavy onboarding wall and a compatibility score nobody explained. Usage looked busy, but it wasn't turning into matches or conversations.</p>
-          <p>It also had far more men than women. Design can't fix a market on its own, so I asked a narrower question: what would make this feel safe enough to join, and to stay? The answer I kept coming back to was trust.</p>
+          <p>It also had far more men than women. Design can't fix a market on its own, so I asked a narrower question: what would make this feel safe enough to join, and to stay? The answer I kept coming back to was trust, and it came down to four questions people had: is this person real, is anyone here right for me, what does this score mean, and why should I come back tomorrow?</p>
           <blockquote class="north">North star for 2.0: <em>fewer profiles, better matches.</em> Every screen should help someone make one good decision.</blockquote>
           <div class="ba">
             <figure><div class="shot"><img src="assets/img/astroverse/profile.webp" alt="A Discover profile with prompts, a voice note and interests" loading="lazy"></div><figcaption><span>Discover</span>Prompts and voice notes, not just photos</figcaption></figure>
@@ -116,8 +116,9 @@
 
         <!-- 01 -->
         <section id="s1" class="block switchback">
-          <p class="kicker"><span class="num">01</span>Problem · Verification wall</p>
-          <h2>People left before they saw <em>a single profile</em></h2>
+          <p class="kicker"><span class="num">01</span>Problem</p>
+          <h2>Is this person <em>real?</em></h2>
+          <p class="lede">People left before they saw a single profile.</p>
           <div class="signal"><span>Signal</span><p>In 1.0, face liveness, KYC and a Kundli animation all came before the first profile. Most onboarding drop-off happened at those steps.</p></div>
           <p class="insight"><span>Insight</span>Trust matters at the moment of contact, not at the door. People verify once there's someone worth verifying for.</p>
           <ol class="decisions">
@@ -135,8 +136,9 @@
 
         <!-- 02 -->
         <section id="s2" class="block switchback">
-          <p class="kicker"><span class="num">02</span>Problem · Endless swiping</p>
-          <h2>Lots of swiping, <em>almost no matches</em></h2>
+          <p class="kicker"><span class="num">02</span>Problem</p>
+          <h2>Is anyone here <em>right for me?</em></h2>
+          <p class="lede">Lots of swiping, almost no matches.</p>
           <div class="signal"><span>Signal</span><p>With an unlimited feed, people disliked 3.4 profiles for every one they liked. Every profile felt disposable, and most matches came from people who had already liked you.</p></div>
           <p class="insight"><span>Insight</span>A short, high-compatibility list respects everyone's time, and showing who's already interested turns browsing into a decision.</p>
           <ol class="decisions">
@@ -154,8 +156,9 @@
 
         <!-- 03 -->
         <section id="s3" class="block switchback">
-          <p class="kicker"><span class="num">03</span>Problem · Unreadable Kundli</p>
-          <h2>A score <em>nobody could read</em></h2>
+          <p class="kicker"><span class="num">03</span>Problem</p>
+          <h2>What does this score <em>mean for us?</em></h2>
+          <p class="lede">Every profile had a number. Nobody could read it.</p>
           <div class="signal"><span>Signal</span><p>Every profile showed "23/36" and eight Sanskrit terms. Most people stopped reading after the second row.</p></div>
           <p class="insight"><span>Insight</span>People trust astrology when it explains them, not when it grades them. And their own deal-breakers still matter.</p>
           <ol class="decisions">
@@ -172,9 +175,10 @@
 
         <!-- 04 -->
         <section id="s4" class="block switchback">
-          <p class="kicker"><span class="num">04</span>Problem · Empty days</p>
-          <h2>Nothing to do <em>after today's picks</em></h2>
-          <div class="signal"><span>Signal</span><p>Limiting Discover created empty days. Once the day's profiles were gone, people had no reason to stay.</p></div>
+          <p class="kicker"><span class="num">04</span>Problem</p>
+          <h2>Why should I <em>come back tomorrow?</em></h2>
+          <p class="lede">My own fix created this one.</p>
+          <div class="signal"><span>Signal</span><p>Limiting profiles solved one problem and created another. Once the day's picks were gone, people had no reason to stay.</p></div>
           <p class="insight"><span>Insight</span>If you limit the core loop, give people a second reason to open the app, ideally one that pays for itself.</p>
           <ol class="decisions">
             <li><h3>Veda, an AI astrologer</h3><p>Answers questions from the user's own Kundli, in a warm Hinglish voice. I designed the conversation UX, session logic and the system prompt.</p><p class="why"><b>Why it mattered:</b> it extends the core belief of the app instead of adding a random feature.</p></li>
