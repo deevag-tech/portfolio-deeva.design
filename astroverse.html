@@ -35,7 +35,7 @@
       <div class="hero-copy">
       <p class="eyebrow"><span>Case study</span>Astroverse 2.0 · ScaleX</p>
       <h1>Fewer profiles, <em>better matches</em></h1>
-      <p class="hero-sub">How I rebuilt a Kundli-based dating app from a swipe clone into a curated product people trust enough to come back to.</p>
+      <p class="hero-sub">How I rebuilt a Kundli-based dating app from a swipe clone into a curated product, designed around trust.</p>
       </div>
       <figure class="hero-art stage" role="img" aria-label="Astroverse 2.0 on three phones: Kundli Match with a 23/36 Cosmic Score, Discover showing Garima's verified profile with an Already into you tag, and a Hinglish chat with Veda, the AI astrologer">
         <div class="st">
@@ -83,8 +83,8 @@
         <section id="tldr" class="block">
           <p class="kicker">Got 30 seconds?</p>
           <div class="tldr">
-            <div><h2 class="mini">The problem</h2><p>Astroverse 1.0 was a swipe app with an astrology score bolted on. People dropped off before they saw a profile, swiped without matching, couldn't read their Kundli score, and had nothing to do once the day's profiles ran out.</p></div>
-            <div><h2 class="mini">What I did</h2><p>I rebuilt it around one idea: help someone decide about <b>one person</b>, not scroll past fifty. Verification moved to the moment of contact, Discover became 3 handpicked profiles a day, the Kundli got plain words, and Veda, an AI astrologer, gave people a reason to return.</p></div>
+            <div><h2 class="mini">The problem</h2><p>Astroverse 1.0 was a swipe app with an astrology score bolted on. People dropped off before they saw a profile, swiped without matching, and couldn't make sense of their Kundli score.</p></div>
+            <div><h2 class="mini">What I did</h2><p>I rebuilt it around one idea: help someone decide about <b>one person</b>, not scroll past fifty. Verification moved to the moment of contact. Discover became 3 handpicked profiles a day. The Kundli got plain words. And Veda, an AI astrologer, gave people something to do after the day's picks.</p></div>
           </div>
           <dl class="metrics">
             <div><dt>26K+</dt><dd>Kundli profiles created</dd></div>
@@ -100,6 +100,7 @@
           <h2>A swipe app wearing a <em>Kundli</em></h2>
           <p>Astroverse is a dating app for Indian millennials and Gen Z who are dating with marriage in mind. It matches people on the 36-point Guna Milan from their birth charts, the same compatibility check many families already trust.</p>
           <p>Version 1.0 followed the Western swipe playbook: an endless feed, a heavy onboarding wall and a compatibility score nobody explained. Usage looked busy, but it wasn't turning into matches or conversations.</p>
+          <p>It also had far more men than women. Design can't fix a market on its own, so I asked a narrower question: what would make this feel safe enough to join, and to stay? The answer I kept coming back to was trust.</p>
           <blockquote class="north">North star for 2.0: <em>fewer profiles, better matches.</em> Every screen should help someone make one good decision.</blockquote>
           <div class="ba">
             <figure><div class="shot"><img src="assets/img/astroverse/profile.webp" alt="A Discover profile with prompts, a voice note and interests" loading="lazy"></div><figcaption><span>Discover</span>Prompts and voice notes, not just photos</figcaption></figure>
@@ -114,6 +115,7 @@
           <div class="signal"><span>Signal</span><p>In 1.0, face liveness, KYC and a Kundli animation all came before the first profile. Most onboarding drop-off happened at those steps.</p></div>
           <p class="insight"><span>Insight</span>Trust matters at the moment of contact, not at the door. People verify once there's someone worth verifying for.</p>
           <ol class="decisions">
+            <li><h3>Drop KYC, keep a quick face check</h3><p>KYC sent people to a third-party app in the middle of sign-up, and most didn't come back. I removed it and kept one liveness check, plus two face photos that have to match.</p><p class="why"><b>Why it mattered:</b> people don't treat dating like banking. The check has to feel as light as the product.</p></li>
             <li><h3>Move verification out of onboarding</h3><p>New users reach real profiles first, so they see the value before we ask for effort.</p><p class="why"><b>Why it mattered:</b> the steps that lost people were no longer between them and the product.</p></li>
             <li><h3>Ask after 3 likes or comments</h3><p>The prompt appears when someone is already interested in a person, framed as "get seen by trusted profiles", not "prove you're human".</p><p class="why"><b>Why it mattered:</b> the request arrives when the reason to say yes is on screen.</p></li>
             <li><h3>Lock chat until both people are verified</h3><p>Nobody can message you without proving they're real, which keeps the safety promise without blocking browsing.</p><p class="why"><b>Why it mattered:</b> trust is guaranteed where it counts, in conversation.</p></li>
@@ -134,6 +136,7 @@
           <ol class="decisions">
             <li><h3>3 handpicked profiles a day</h3><p>8 on Pro, ranked by Guna score and stated preferences instead of recency.</p><p class="why"><b>Why it mattered:</b> scarcity made each profile worth a proper look.</p></li>
             <li><h3>An "Already into you" tag</h3><p>Profiles of people who liked you first are marked in the feed.</p><p class="why"><b>Why it mattered:</b> it surfaces the likeliest matches at the moment of choice.</p></li>
+            <li><h3>Full-screen photos, after I got it wrong</h3><p>I first made photos small and black and white, to put personality ahead of looks. Then I studied the leading dating apps, and every one gave photos the full screen. I switched, and kept the Kundli score as a supporting signal.</p><p class="why"><b>Why it mattered:</b> looks still play a big part in choosing. The design had to start from what people do, not what I hoped they'd do.</p></li>
             <li><h3>Weekly Top Picks</h3><p>A small, high-compatibility set refreshed every week, announced at the app's evening peak.</p><p class="why"><b>Why it mattered:</b> a reason to come back that isn't another swipe.</p></li>
           </ol>
           <div class="ba">
@@ -169,8 +172,9 @@
           <p class="insight"><span>Insight</span>If you limit the core loop, give people a second reason to open the app, ideally one that pays for itself.</p>
           <ol class="decisions">
             <li><h3>Veda, an AI astrologer</h3><p>Answers questions from the user's own Kundli, in a warm Hinglish voice. I designed the conversation UX, session logic and the system prompt.</p><p class="why"><b>Why it mattered:</b> it extends the core belief of the app instead of adding a random feature.</p></li>
+            <li><h3>Pick the AI model with a scorecard</h3><p>I ran the same prompts through several models and scored the answers on tone, accuracy to the Kundli, freshness, length and cost. Gemini won, mainly on tone and length.</p><p class="why"><b>Why it mattered:</b> an astrologer who sounds wrong isn't believed, even when the answer is right.</p></li>
             <li><h3>Love life free, other topics paid</h3><p>Questions about love life stay free; questions on other topics are paid.</p><p class="why"><b>Why it mattered:</b> the free part feeds dating; the paid part funds it.</p></li>
-            <li><h3>A pricing A/B test: time vs questions</h3><p>Two ways to charge for a session, tested before committing to one.</p><p class="why"><b>Why it mattered:</b> we let behaviour pick the model, not opinions.</p></li>
+            <li><h3>A pricing A/B test: time vs questions</h3><p>We launched with question packs, then tested them against timed sessions paid from a wallet. Time won on both engagement and buying, so that's what we shipped.</p><p class="why"><b>Why it mattered:</b> the team had different views. The test settled it, not the loudest opinion.</p></li>
           </ol>
           <div class="ba">
             <figure><div class="shot"><img src="assets/img/astroverse/ask-veda.webp" alt="Kundli tab with an Ask Veda card above the love profile" loading="lazy"></div><figcaption><span>New</span>Entry point from the Kundli tab</figcaption></figure>
@@ -202,6 +206,7 @@
             <li><b>Constraints create intent.</b> Limits made each profile feel worth a real decision.</li>
             <li><b>Ask for effort when the reason is on screen.</b> Verification worked once it was tied to a person, not a form.</li>
             <li><b>Explain, don't grade.</b> Astrology earns trust when it says something about you.</li>
+            <li><b>Check the assumption before designing around it.</b> The black-and-white photos were my idea of how people should choose, not how they do.</li>
             <li><b>If you limit the core loop, add a second one.</b> Veda filled the empty days and opened a revenue line.</li>
           </ul>
         </section>
